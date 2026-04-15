@@ -132,5 +132,5 @@ The project demonstrates that incremental architectural improvements, such as Bi
 
 ## 👩‍💻 Author
 
-**Kavya Rai**  
+**Koncha Lavanya**  
 IIT Kharagpur
